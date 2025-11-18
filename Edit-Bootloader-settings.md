@@ -1,0 +1,1 @@
+the config is located in `/boot/loader/loader.conf`
