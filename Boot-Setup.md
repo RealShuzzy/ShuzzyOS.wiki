@@ -1,9 +1,24 @@
+# Bootsetup
+
+- Bootloader - [Systemd-boot](https://wiki.archlinux.org/title/Systemd-boot)
+- Loadingscreen - [Plymouth](https://wiki.archlinux.org/title/Plymouth)
+- Display Manager - [Ly](https://wiki.archlinux.org/title/Ly)
+
 ## Bootloader
 
-When selected in your BIOS/UEFI, the System boots directly into Systemd-boot  
-Systemd-boot is silenced, meaning its hidden and auto selects ShuzzyOS  
-If you wish to select other boot options, press space during your Motherboard-Manufacturers-Bootscreen to show Systemd-boot  
-By default, systemd-boot has the option to boot into ShuzzyOS normaly, fallback when it doesnt work otherwise, and boot into your bios/uefi  
+**ShuzzyOS** uses [Systemd-boot](https://wiki.archlinux.org/title/Systemd-boot) as its Bootloader.  
+>✅ Its **super fast** and **lightweight**, and since its hidden, we dont need a fancy GUI Bootloader  
+
+- When selected in your UEFI, the System boots directly into Systemd-boot 
+- Systemd-boot is silenced, meaning its hidden and auto selects ShuzzyOS  
+- If you wish to select other boot options, press `space` during your Motherboard-Manufacturers-Bootscreen to show the Bootloader 
+### Boot options
+>By default the Bootloader has 3 Boot options
+- ShuzzyOS (Default, silent boot)
+- ShuzzyOS Fallback (Debug mode, normal Archlinux boot) 
+- Reboot Into Firmware Interface (Boot into your UEFI)
+
+If you wish to add a boot option, make a new entry in `/boot/loader/entries/example.conf` and call it whatever you want
 
 [Systemd-boot Man Page](https://man.archlinux.org/man/systemd-boot.7.en)
 
