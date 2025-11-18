@@ -1,5 +1,3 @@
-# Bootsetup
-
 - Bootloader - [Systemd-boot](https://wiki.archlinux.org/title/Systemd-boot)
 - Hooks
 - Loadingscreen - [Plymouth](https://wiki.archlinux.org/title/Plymouth)
