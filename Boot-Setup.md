@@ -3,6 +3,8 @@
 - Loadingscreen - [Plymouth](https://wiki.archlinux.org/title/Plymouth)
 - Display Manager - [Ly](https://wiki.archlinux.org/title/Ly)
 
+---
+
 ## Bootloader
 **ShuzzyOS** uses [Systemd-boot](https://wiki.archlinux.org/title/Systemd-boot) as its Bootloader.  
 >✅ Its **super fast** and **lightweight**, and since its hidden, we dont need a fancy GUI Bootloader.  
